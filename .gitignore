@@ -1,0 +1,8 @@
+build/
+dist/
+nbproject/private/
+nbbuild/
+nbdist/
+*.log
+facturas/
+/Factura_*.pdf
