@@ -37,20 +37,6 @@ librerias/        # Dependencias de terceros (iText, JFreeChart, JCalendar, Abso
 - JCalendar (selector de fechas)
 - JDBC — SQL Server (driver no incluido en el repo; ver sección de base de datos)
 
-## Base de datos
 
-El acceso a datos está centralizado en `Modelo/Conexion.java`, que se conecta a una instancia
-de **SQL Server** local (`jdbc:sqlserver://localhost:1433;databaseName=SistemaVentas`).
 
-> **Nota**: la conexión no está configurada/activa en este repositorio (credenciales de
-> ejemplo hardcodeadas). Para levantar la base es necesario crear el esquema `SistemaVentas`
-> con las tablas `Usuarios`, `Clientes`, `Productos`, `Proveedores` y `Ventas`, y agregar el
-> driver `mssql-jdbc` al classpath del proyecto.
 
-## Cómo ejecutar
-
-1. Abrir la carpeta del proyecto con NetBeans (proyecto Ant/Java estándar).
-2. Verificar que las librerías de `librerias/librerias/` estén asociadas en el classpath
-   (ya configurado en `nbproject/project.properties`).
-3. Ejecutar el proyecto — el punto de entrada (`sistemaventa.SistemaVenta`) abre la ventana
-   de **Login**.
